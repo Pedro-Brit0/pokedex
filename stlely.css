@@ -1,8 +1,455 @@
-*{
+:root {
+  /* Normal */
+  --normal-detalhes: #A8A878;
+  --normal-fundo: #4B4B40;
+
+  /* Fire */
+  --fire-detalhes: #F08030;
+  --fire-fundo: #6B3A1A;
+
+  /* Water */
+  --water-detalhes: #6890F0;
+  --water-fundo: #26436E;
+
+  /* Electric */
+  --electric-detalhes: #F8D030;
+  --electric-fundo: #6B5A12;
+
+  /* Grass */
+  --grass-detalhes: #78C850;
+  --grass-fundo: #2F5A2A;
+
+  /* Ice */
+  --ice-detalhes: #98D8D8;
+  --ice-fundo: #2F5F63;
+
+  /* Fighting */
+  --fighting-detalhes: #C03028;
+  --fighting-fundo: #6B2420;
+
+  /* Poison */
+  --poison-detalhes: #A040A0;
+  --poison-fundo: #5A2A5A;
+
+  /* Ground */
+  --ground-detalhes: #E0C068;
+  --ground-fundo: #62502A;
+
+  /* Flying */
+  --flying-detalhes: #A890F0;
+  --flying-fundo: #3F3A6E;
+
+  /* Psychic */
+  --psychic-detalhes: #F85888;
+  --psychic-fundo: #7A2A48;
+
+  /* Bug */
+  --bug-detalhes: #A8B820;
+  --bug-fundo: #4A5412;
+
+  /* Rock */
+  --rock-detalhes: #B8A038;
+  --rock-fundo: #5A4E1E;
+
+  /* Ghost */
+  --ghost-detalhes: #705898;
+  --ghost-fundo: #41325E;
+
+  /* Dragon */
+  --dragon-detalhes: #7038F8;
+  --dragon-fundo: #3A2A7A;
+
+  /* Dark */
+  --dark-detalhes: #705848;
+  --dark-fundo: #3A2E28;
+
+  /* Steel */
+  --steel-detalhes: #B8B8D0;
+  --steel-fundo: #484A5E;
+
+  /* Fairy */
+  --fairy-detalhes: #EE99AC;
+  --fairy-fundo: #7A3A4E;
+}
+
+* {
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.cards{
+@font-face {
+    font-family: "PokemonSolid";
+    src: url("./fonts/Pokemon\ Solid.ttf") format("truetype");
+}
+
+.cardbug {
+    padding: 15px;
+    background: var(--bug-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardbug:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--bug-detalhes);
+    background: var(--bug-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.carddark {
+    padding: 15px;
+    background: var(--dark-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.carddark:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--dark-detalhes);
+    background: var(--dark-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardnormal {
+    padding: 15px;
+    background: var(--normal-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardnormal:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--normal-detalhes);
+    background: var(--normal-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardfire {
+    padding: 15px;
+    background: var(--fire-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardfire:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--fire-detalhes);
+    background: var(--fire-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardwater {
+    padding: 15px;
+    background: var(--water-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardwater:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--water-detalhes);
+    background: var(--water-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardelectric {
+    padding: 15px;
+    background: var(--electric-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardelectric:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--electric-detalhes);
+    background: var(--electric-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardgrass {
+    padding: 15px;
+    background: var(--grass-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardgrass:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--grass-detalhes);
+    background: var(--grass-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardice {
+    padding: 15px;
+    background: var(--ice-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardice:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--ice-detalhes);
+    background: var(--ice-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardfighting {
+    padding: 15px;
+    background: var(--fighting-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardfighting:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--fighting-detalhes);
+    background: var(--fighting-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardpoison {
+    padding: 15px;
+    background: var(--poison-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardpoison:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--poison-detalhes);
+    background: var(--poison-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardground {
+    padding: 15px;
+    background: var(--ground-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardground:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--ground-detalhes);
+    background: var(--ground-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardflying {
+    padding: 15px;
+    background: var(--flying-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardflying:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--flying-detalhes);
+    background: var(--flying-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardpsychic {
+    padding: 15px;
+    background: var(--psychic-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardpsychic:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--psychic-detalhes);
+    background: var(--psychic-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardrock {
+    padding: 15px;
+    background: var(--rock-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardrock:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--rock-detalhes);
+    background: var(--rock-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardghost {
+    padding: 15px;
+    background: var(--ghost-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardghost:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--ghost-detalhes);
+    background: var(--ghost-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.carddragon {
+    padding: 15px;
+    background: var(--dragon-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.carddragon:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--dragon-detalhes);
+    background: var(--dragon-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardsteel {
+    padding: 15px;
+    background: var(--steel-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardsteel:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--steel-detalhes);
+    background: var(--steel-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.cardfairy {
+    padding: 15px;
+    background: var(--fairy-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cardfairy:hover {
+    padding: 15px;
+    box-shadow: 0 0 20px var(--fairy-detalhes);
+    background: var(--fairy-fundo);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.75s;
+}
+
+.pkdx {
+    font-family: "PokemonSolid", sans-serif;
+    color: #FFCB05;
+    -webkit-text-stroke: 3px #3B4CCA;
+    paint-order: stroke fill;
+    letter-spacing: 2px;
+}
+
+.cards {
     display: grid;
     /* o auto-fill faz com que o navegador decida qunatas colunas tem.
     minmax() é a altura maxima e minima que o card pode ter. */
@@ -11,38 +458,87 @@
     margin-top: 15px;
 }
 
-.card{
-    padding: 15px;
-	background: #3c3c3c;
-    border-radius: 10px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
-
-.pkimg{
+.pkimg {
     width: 150px;
     height: 150px;
     border-radius: 10px;
 }
 
-p{
+p {
     margin: 0px;
     margin-top: 10px;
 }
 
-.nump{
+.nump {
     font-size: 13px;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    color: aliceblue;
+    color: #9A9AA8;
 }
 
-.nomp{
-    color: antiquewhite;
+.numpd {
+    font-size: 13px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.nomp {
+    color: #F1F1F4;
     /* deixa a primeira letra da palavara que estiver escrita em maiusculo. */
     text-transform: capitalize;
 }
 
-.carrega{
+.nompd {
+    /* deixa a primeira letra da palavara que estiver escrita em maiusculo. */
+    text-transform: capitalize;
+}
+
+.carrega {
     display: none;
+}
+
+body {
+    background-color: #1B1B22;
+}
+
+.pesquisar {
+    background-color: #E63946;
+    color: #F1F1F4;
+    border-color: #E63946;
+    cursor: pointer;
+}
+
+.limpar {
+    background-color: #2A2A33;
+    color: #9A9AA8;
+    border-color: #2A2A33;
+    cursor: pointer;
+}
+
+.aleat {
+    background: transparent;
+    border: 2px solid #E63946;
+    color: #E63946;
+    cursor: pointer;
+}
+
+.cent{
+    display: flex;
+    justify-content: center;
+}
+
+.error{
+    color: #F1F1F4;
+}
+
+.carrega{
+    color: #F1F1F4;
+}
+
+.carmais {
+    background-color: #2A2A33;
+    color: #9A9AA8;
+    width: 100px;
+    height: 50px;
+    border-style: solid;
+    border-radius: 25px;
+    cursor: pointer;
 }
